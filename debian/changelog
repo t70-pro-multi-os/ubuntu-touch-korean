@@ -1,0 +1,6 @@
+lomiri-keyboard-dict-ko (1.0) unstable; urgency=medium
+
+  * Korean prediction database from OpenSubtitles2018, counted with the
+    blanks and separators presage uses for typed text.
+
+ -- lexia lim <limlexia@gmail.com>  Sat, 28 Nov 2026 15:16:54 +0900
