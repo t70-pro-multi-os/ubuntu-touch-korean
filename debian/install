@@ -1,0 +1,2 @@
+usr/share/fontconfig/conf.avail/*.conf
+etc/fonts/snap-override/*.conf

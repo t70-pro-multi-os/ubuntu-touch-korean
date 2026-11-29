@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+# The emoji rule edits fonts' character sets when they are scanned: the
+# system caches made before it was installed do not have it.
+if [ "$1" = configure ] && command -v fc-cache >/dev/null; then
+    fc-cache -s -f >/dev/null 2>&1 || true
+fi
+#DEBHELPER#

@@ -1,0 +1,6 @@
+t70pro-fonts (0.1) unstable; urgency=medium
+
+  * Korean, Japanese and Chinese font preferences (from the port's
+    overlay) and colour emoji ahead of other fonts' black-and-white glyphs.
+
+ -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 16:00:00 +0900

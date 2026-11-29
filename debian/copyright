@@ -1,0 +1,8 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: t70pro-fonts
+
+Files: *
+Copyright: 2026 lexia lim
+License: GPL-3.0-or-later
+ On Debian systems the full text of the GPL 3 is in
+ /usr/share/common-licenses/GPL-3.

@@ -1,0 +1,18 @@
+Source: t70pro-fonts
+Section: fonts
+Priority: optional
+Maintainer: lexia lim <limlexia@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Vcs-Git: https://github.com/t70-pro-multi-os/t70pro-fonts.git
+
+Package: t70pro-fonts
+Architecture: all
+Depends: fontconfig, fonts-noto-cjk, fonts-nanum, fonts-dejavu-core,
+ fonts-noto-color-emoji, ${misc:Depends}
+Description: font choices of Ubuntu Touch on the Teclast T70 Pro
+ Korean text in the Nanum fonts, then Noto CJK KR; Japanese and Chinese in
+ their Noto CJK faces; Latin in DejaVu; emoji in colour (Noto Color Emoji)
+ rather than in the black-and-white glyphs other fonts carry. The same
+ rules apply inside snaps (/etc/fonts/snap-override).
