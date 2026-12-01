@@ -1,6 +1,13 @@
-t70pro-fonts (0.1) unstable; urgency=medium
+ubuntu-touch-korean (0.3) unstable; urgency=medium
 
-  * Korean, Japanese and Chinese font preferences (from the port's
-    overlay) and colour emoji ahead of other fonts' black-and-white glyphs.
+  * Korean for Ubuntu Touch in one package, named for what it is: the font
+    choices (Korean in Nanum, then Noto CJK KR; colour emoji ahead of other
+    fonts' black-and-white glyphs) and the hardware keyboard input method
+    (fcitx5 with Hangul, started with Lomiri as lomiri-fcitx5.service,
+    starting in Hangul) were two packages named after one device.
+  * Paths without a device name: 45-ubuntu-touch-emoji.conf,
+    64-ubuntu-touch-cjk.conf, /usr/lib/environment.d/70-fcitx5-xim.conf.
+  * tools/mk-emoji-rule.py writes the emoji rule from the character set kept
+    in the repository.
 
- -- lexia lim <limlexia@gmail.com>  Sun, 29 Nov 2026 16:00:00 +0900
+ -- lexia lim <limlexia@gmail.com>  Tue, 01 Dec 2026 20:50:49 +0900

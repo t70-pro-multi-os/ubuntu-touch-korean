@@ -1,18 +1,26 @@
-Source: t70pro-fonts
-Section: fonts
+Source: ubuntu-touch-korean
+Section: localization
 Priority: optional
 Maintainer: lexia lim <limlexia@gmail.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
-Vcs-Git: https://github.com/t70-pro-multi-os/t70pro-fonts.git
+Homepage: https://github.com/t70-pro-multi-os/ubuntu-touch-korean
+Vcs-Git: https://github.com/t70-pro-multi-os/ubuntu-touch-korean.git
 
-Package: t70pro-fonts
+Package: ubuntu-touch-korean
 Architecture: all
 Depends: fontconfig, fonts-noto-cjk, fonts-nanum, fonts-dejavu-core,
- fonts-noto-color-emoji, ${misc:Depends}
-Description: font choices of Ubuntu Touch on the Teclast T70 Pro
- Korean text in the Nanum fonts, then Noto CJK KR; Japanese and Chinese in
- their Noto CJK faces; Latin in DejaVu; emoji in colour (Noto Color Emoji)
- rather than in the black-and-white glyphs other fonts carry. The same
- rules apply inside snaps (/etc/fonts/snap-override).
+ fonts-noto-color-emoji, fcitx5, fcitx5-hangul, ${misc:Depends}
+Description: Korean for Ubuntu Touch: fonts and hardware keyboard input
+ Fonts: Korean text in the Nanum fonts, then Noto CJK KR; Japanese and
+ Chinese in their Noto CJK faces; Latin in DejaVu; emoji in colour (Noto
+ Color Emoji) rather than in the black-and-white glyphs other fonts carry.
+ The same rules apply inside snaps (/etc/fonts/snap-override).
+ .
+ Input: Korean typed on a hardware keyboard in every app, next to the
+ on-screen keyboard. fcitx5 starts with the Lomiri session as a Wayland
+ input method (input-method-v2 with its keyboard grab, which Lomiri grants
+ it) and as an XIM server for X11 apps. Hangul and English are toggled with
+ the Hangul key, the right Alt key or Shift+Space; the state is shared by
+ all apps. The on-screen keyboard (maliit) is unchanged.

@@ -1,0 +1,27 @@
+[Hotkey]
+# Enumerate when press trigger key repeatedly
+EnumerateWithTriggerKeys=True
+
+[Hotkey/TriggerKeys]
+0=Hangul
+1=Alt_R
+2=Shift+space
+
+[Hotkey/AltTriggerKeys]
+
+[Behavior]
+# One Hangul/English state for all apps, as on Android
+ShareInputState=All
+# Start in Hangul (the group's DefaultIM), also after fcitx5 restarts: it
+# keeps no state across a restart, and it came back in English (keyboard-us)
+ActiveByDefault=True
+
+[Behavior/DisabledAddons]
+# Windows of their own (candidate window, tray, notifications) and a second
+# on-screen keyboard: Lomiri has maliit and shows no tray
+0=classicui
+1=kimpanel
+2=notificationitem
+3=notifications
+4=virtualkeyboard
+5=clipboard

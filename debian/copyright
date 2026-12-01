@@ -1,5 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: t70pro-fonts
+Upstream-Name: ubuntu-touch-korean
+Source: https://github.com/t70-pro-multi-os/ubuntu-touch-korean
 
 Files: *
 Copyright: 2026 lexia lim

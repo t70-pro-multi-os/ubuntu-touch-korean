@@ -1,0 +1,16 @@
+[Unit]
+Description=Fcitx 5, the input method for hardware keyboards
+Documentation=https://github.com/t70-pro-multi-os/ubuntu-touch-korean
+# After Lomiri, as maliit-server: fcitx5 connects to Lomiri's Wayland
+# display (input-method-v2, granted to /usr/bin/fcitx5 by qtmir) and to its
+# X11 display for XIM. A Lomiri restart restarts it.
+After=lomiri-full-greeter.service lomiri-full-shell.service lomiri-greeter.service lomiri-shell.service
+PartOf=lomiri-full-greeter.service lomiri-full-shell.service lomiri-greeter.service lomiri-shell.service
+
+[Service]
+ExecStart=/usr/bin/fcitx5
+Restart=on-failure
+RestartSec=1s
+
+[Install]
+WantedBy=lomiri-full-greeter.service lomiri-full-shell.service lomiri-greeter.service lomiri-shell.service

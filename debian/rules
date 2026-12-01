@@ -1,3 +1,8 @@
 #!/usr/bin/make -f
+
 %:
 	dh $@
+
+# The unit is named after what it runs, not after the package.
+override_dh_installsystemduser:
+	dh_installsystemduser --name=lomiri-fcitx5

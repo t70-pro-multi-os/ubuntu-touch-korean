@@ -1,2 +1,4 @@
 usr/share/fontconfig/conf.avail/*.conf
 etc/fonts/snap-override/*.conf
+etc/xdg/fcitx5
+usr/lib/environment.d
