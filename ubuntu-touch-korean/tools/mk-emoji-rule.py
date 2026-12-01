@@ -2,7 +2,7 @@
 """Writes the emoji rule (45-ubuntu-touch-emoji.conf, and its copy for
 snaps) from Noto Color Emoji's character set in
 tools/noto-color-emoji-charset.txt (`fc-query -f '%{charset}'` of
-NotoColorEmoji.ttf). Run from the repository's top directory."""
+NotoColorEmoji.ttf). Run from the package directory (ubuntu-touch-korean/)."""
 import os
 
 charset = open("tools/noto-color-emoji-charset.txt").read().split()
