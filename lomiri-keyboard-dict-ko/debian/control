@@ -1,0 +1,17 @@
+Source: lomiri-keyboard-dict-ko
+Section: x11
+Priority: optional
+Maintainer: lexia lim <limlexia@gmail.com>
+Build-Depends: debhelper-compat (= 13), python3
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: lomiri-keyboard-dict-ko
+Architecture: all
+Depends: ${misc:Depends}
+Enhances: lomiri-keyboard-korean
+Description: Korean word prediction database for the Lomiri keyboard
+ Word, word pair and word triple counts from the Korean subtitles of
+ OpenSubtitles2018 (2.3 million lines of everyday speech), in the presage
+ database format lomiri-keyboard reads. The keyboard uses it in place of
+ the Korean plugin's own database, which is built from one short story.

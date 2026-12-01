@@ -1,0 +1,29 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: lomiri-keyboard-dict-ko
+
+Files: *
+Copyright: 2026 lexia lim <limlexia@gmail.com>
+License: GPL-3.0-or-later
+
+Files: corpus/*
+Comment: Not in the source: tools/fetch-corpus.sh downloads it at build
+ time and checks its SHA-256. The binary package carries only word, word
+ pair and word triple counts computed from it (database_ko.db), no text.
+ .
+ OpenSubtitles2018, Korean monolingual text, distributed by OPUS:
+ P. Lison and J. Tiedemann (2016), OpenSubtitles2016: Extracting Large
+ Parallel Corpora from Movie and TV Subtitles, LREC 2016.
+ The subtitles come from http://www.opensubtitles.org/.
+Copyright: opensubtitles.org and the subtitle authors
+License: other
+ OPUS distributes the corpus for research and development with the request
+ to cite the paper above and to credit opensubtitles.org.
+
+License: GPL-3.0-or-later
+ This program is free software: you can redistribute it and/or modify it
+ under the terms of the GNU General Public License as published by the Free
+ Software Foundation, either version 3 of the License, or (at your option)
+ any later version.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 3 can be found in "/usr/share/common-licenses/GPL-3".

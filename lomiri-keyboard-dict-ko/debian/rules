@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+# The corpus is fetched by tools/fetch-corpus.sh before the build.
+CORPUS = corpus/ko.txt.gz
+CORPUS_SHA256 = 19492a2b41ce6f3b0de0b14cf2d5868ebda98cece4daf968c03b15ab46bfb89e
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	echo "$(CORPUS_SHA256)  $(CORPUS)" | sha256sum -c -
+	python3 tools/build-ngram-db.py $(CORPUS) database_ko.db --min 3,3,5
+
+override_dh_auto_clean:
+	rm -f database_ko.db
